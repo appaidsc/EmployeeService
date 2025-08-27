@@ -1,0 +1,4 @@
+package com.employee.repository;
+
+public class EmployeeRepository {
+}
